@@ -1,0 +1,28 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+html, body {
+  height: 100vh;
+}
+
+body {
+  background-color: rgb(187, 205, 162);
+  display: flex;
+ align-items: center;
+  justify-content: center;
+}
+
+div {
+  width: 30%;
+  height: 30%;
+}
+
+#box1 {
+  background-color: blueviolet;
+}
+
+#box2 {
+  background-color: aquamarine;
+}

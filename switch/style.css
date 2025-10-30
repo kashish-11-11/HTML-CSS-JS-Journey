@@ -1,0 +1,70 @@
+*{
+  margin: 0%;
+  padding: 0%;
+}
+html, body{
+  height: 100%;
+  width: 100%;
+}
+body{
+    background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#box{
+   background-color: rgb(7, 29, 103); 
+   height: 180px;
+width: 290px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+#switch {
+  background-image: url("night.jpg");
+  background-color: aqua;
+  height: 60px;
+  width: 170px;
+  border-radius: 23px;
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 0.5s ease-in-out;
+}
+
+#switch:hover {
+  background-image: url("Day.jpeg");
+  background-size: cover;
+  background-position: center;
+  
+}
+
+
+#button {
+  height: 49px;
+  width: 48px;
+  border-radius: 50%;
+  background-color: rgb(249, 246, 246);
+  position: absolute;
+  top: 5px;
+  right: 5px;   /* <-- Move to right side */
+  z-index: 2;
+  
+}
+#button:hover{
+   top: 5px;
+  left: 5px;
+  background-color: rgb(214, 214, 46);  
+}
+
+img {
+  object-fit: cover;
+  height: 50px;
+  width: 160px;
+  border-radius: 23px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}

@@ -1,0 +1,36 @@
+*{
+margin: 0%;
+padding: 0%;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: blanchedalmond;
+  
+}
+main {
+  
+}
+div{
+width:  100px;
+height:100px;
+}
+
+#box1{
+background-color: aquamarine;
+
+}
+#box2{
+    background-color: azure;
+}
+#box3{
+    background-color: rgb(232, 162, 70);
+}
+.backgroundcolor{
+background-color: rgb(159, 219, 177);
+font-weight: bold;
+font-style: italic;
+
+}
